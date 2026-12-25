@@ -364,6 +364,7 @@ Mechanical Engineering Graduate | Aspiring Data Analyst | AI & Machine Learning 
 
 - GitHub: https://github.com/AtulCoder09
 - Project: https://github.com/AtulCoder09/Automated-AI-Stress-Detection-Model
+- Website Dashboard: https://smart-stress-detection-system.netlify.app/
 
 ## ⭐ Support
 
